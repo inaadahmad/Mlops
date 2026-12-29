@@ -22,4 +22,4 @@ def test_model_accuracy_threshold():
     model = train_model(X_train, y_train)
     acc = accuracy_score(y_test, model.predict(X_test))
 
-    assert acc >= 0.90, f"Accuracy {acc:.3f} is below the 0.90 threshold"
+    assert acc >= 0.99, f"Accuracy {acc:.3f} is below the 0.99 threshold"
